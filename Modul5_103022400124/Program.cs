@@ -2,7 +2,7 @@
 using System;
 class PemrosesData
 {
-    public int DapatkanNilaiTerbesar<T>(T nilai1, T nilai2, T nilai3)
+    public T DapatkanNilaiTerbesar<T>(T nilai1, T nilai2, T nilai3)
     {
         Console.WriteLine($"nilai1 : {nilai1}");
         Console.WriteLine($"nilai2 : {nilai2}");
@@ -18,7 +18,6 @@ class PemrosesData
             max = nilai3;
         }
 
-        Console.WriteLine($"Nilai terbesar : {max}");
         return max;
     }
 }
